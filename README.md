@@ -95,6 +95,9 @@ Settings are environment variables. All are optional.
 | `MAIL_HOST` `MAIL_PORT` `MAIL_USER` `MAIL_PASS` `MAIL_FROM` | none | Email sending (or use the Admin Panel's Email box) |
 | `GB_STORE` | auto | `json` forces the JSON-file engine |
 
+# Credits
+M Abdullah Raheel & Hamza Rashid (Team GameBazaar)
+
 ## Notes
 
 - Everything players and admins create lives in the `data` folder. It is not in this repository and must never be committed (it contains password hashes and mail settings). `node server.js export` writes a safe `starter/` catalogue (no accounts) that fresh installs load automatically.
