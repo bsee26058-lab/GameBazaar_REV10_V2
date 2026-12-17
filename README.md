@@ -38,7 +38,7 @@ On first try It will present you with a warning asking if you are sure and to be
 | Database | SQLite (`node:sqlite`), with an automatic JSON-file fallback on older Node |
 | Email | Built-in SMTP client (plain, STARTTLS and TLS), works with Gmail App passwords |
 | Launcher | PowerShell helper on the player's PC talking to the site over a local HTTP port |
-| Deployment | systemd service behind Caddy (automatic https) on an Ubuntu VPS |
+| Deployment | Ngrok deployment |
 | Tests | Node's built-in test runner, 30 automated API tests |
 
 ## Quick start (your own PC)
