@@ -8,7 +8,7 @@
 
 # Website's Deployment:
 As of right now the website is hosted on ngrok which transforms a localhost:3000 or simmillar port number address to something that the world wide web can access.
-On first try It will present you with a warning asking if you are sure and to be mindful of the link and be wary of whoever sent you the link. Click "Visit Site" and you are here
+On first try It will present you with a warning asking if you are sure and to be mindful of the link and be wary of whoever sent you the link. Click "Visit Site" and you are here. It also requires the host computer to be on at all times so in the event the website returns an output of not accessible that means the computer is off
 
 ## Features
 
