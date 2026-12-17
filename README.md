@@ -4,6 +4,12 @@
 
 ![Store](docs/img/02-store.jpg)
 
+# Live Website: https://amused-antler-skincare.ngrok-free.dev/
+
+# Website's Deployment:
+As of right now the website is hosted on ngrok which transforms a localhost:3000 or simmillar port number address to something that the world wide web can access.
+On first try It will present you with a warning asking if you are sure and to be mindful of the link and be wary of whoever sent you the link. Click "Visit Site" and you are here
+
 ## Features
 
 | Area | What it does |
